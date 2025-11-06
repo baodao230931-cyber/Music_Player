@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle - Music Player</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <div class="music-player">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <span class="logo">circle</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><span class="material-symbols-outlined">home</span> Home</li>
+                <li><span class="material-symbols-outlined">search</span> Search</li>
+                <li><span class="material-symbols-outlined">album</span> Playlists</li>
+                <li><span class="material-symbols-outlined">notifications</span> Notifications <span class="notification-dot"></span></li>
+                <li><span class="material-symbols-outlined">diamond</span> Premium Content</li>
+            </ul>
+            <div class="sidebar-footer">
+                 <button class="download-app-btn">Download Desktop App</button>
+                 <div class="user-profile">
+                    <img src="bao.jpg" alt="User Avatar">
+                    <span>Đào Tuấn Bảo</span>
+                    <span class="material-symbols-outlined">expand_more</span>
+                </div>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-nav">
+                    <button class="active">Music</button>
+                    <button>Podcasts</button>
+                    <button>Jazz</button>
+                    <button>Electronic</button>
+                    <button>Rock Classic</button>
+                    <button>Hip Hop</button>
+                </div>
+                <div class="search-bar">
+                    <span class="material-symbols-outlined">search</span>
+                    <input type="text" placeholder="Search for something">
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <div class="left-pane">
+                    <section class="content-section">
+                        <h2>Popular Albums</h2>
+                        <div class="card-container">
+                            <div class="album-card">
+                                <img src="danhdoi.webp" alt="Album Cover">
+                                <h3>Đánh Đổi </h3>
+                                <p>Obito , Shiki , RPT MCK</p>
+                                <div class="card-footer">
+                                    <span>20 Track • 598K Likes</span>
+                                    <span class="material-symbols-outlined">play_circle</span>
+                                </div>
+                            </div>
+                            <div class="album-card">
+                                <img src="mtp.jpg" alt="Album Cover">
+                                <h3>m-tp M-TP</h3>
+                                <p>Sơn Tùng MTP</p>
+                                <div class="card-footer">
+                                    <span>18 Track • 1.2B Likes</span>
+                                    <span class="material-symbols-outlined">play_circle</span>
+                                </div>
+                            </div>
+                             <div class="album-card">
+                                <img src="ai.jpg" alt="Album Cover">
+                                <h3>Ái </h3>
+                                <p>tlinh</p>
+                                <div class="card-footer">
+                                    <span>16 Track • 748K Likes</span>
+                                    <span class="material-symbols-outlined">play_circle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Picked for you</h2>
+                        <div class="picked-for-you-card">
+                            <img src="lenhe.jpg" alt="Picked for you">
+                            <div class="picked-content">
+                                <span class="playlist-tag">Track</span>
+                                <h3> Rapper Lè Nhè </h3>
+                                <p>HS_Robe</p>
+                                <div class="playlist-details">
+                                    <span>3:52</span>
+                                    <span>44K Likes</span>
+                                    <span></span>
+                                </div>
+                                <div class="playlist-tags">
+                                    <span>Hip Hop</span>
+                                </div>
+                            </div>
+                            <div class="picked-actions">
+                                <span class="material-symbols-outlined">favorite_border</span>
+                                <span class="material-symbols-outlined">share</span>
+                                <span class="material-symbols-outlined play-icon-large">play_circle</span>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section class="content-section">
+                        <h2>Recent</h2>
+                        <ul class="song-list">
+                            <li>
+                                <div class="song-info">
+                                    <span>1</span>
+                                    <img src="panorama.jpg" alt="Song cover">
+                                    <div>
+                                        <h4>Panorama</h4>
+                                        <p>Richie D.ICY ft Obito</p>
+                                    </div>
+                                </div>
+                                <div class="song-meta">
+                                    <span>3:25</span>
+                                    <span class="material-symbols-outlined">favorite_border</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <aside class="right-pane">
+                    <section class="content-section">
+                        <h2>Popular Artists</h2>
+                        <div class="artist-grid">
+                            <div class="artist-circle">
+                                <img src="tobi.jpg" alt="tobi">
+                                <p>Obito</p>
+                            </div>
+                             <div class="artist-circle">
+                                <img src="sza.jpg" alt="sza">
+                                <p>SZA</p>
+                            </div>
+                             <div class="artist-circle">
+                                <img src="sontung.jpg" alt="sontung">
+                                <p>Sếp</p>
+                            </div>
+                             <div class="artist-circle">
+                                <img src="buitruonglinh.jpg" alt="buitruonglinh">
+                                <p>buitruonglinh</p>
+                            </div>
+                             <div class="artist-circle">
+                                <img src="robe.jpg" alt="robe">
+                                <p>Hustlang Robber</p>
+                            </div>
+                             <div class="artist-circle">
+                                <img src="mck.jpg" alt="mck">
+                                <p>RPT MCK</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Top Podcasts</h2>
+                        <div class="podcast-container">
+                            <div class="podcast-card">
+                                <img src="camm.jpg" alt="Podcast">
+                                <p>camm Podcast</p>
+                            </div>
+                             <div class="podcast-card">
+                                <img src="giangoi.jpg" alt="Podcast">
+                                <p>Giang ơi </p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Next in Queue</h2>
+                        <ul class="queue-list">
+                            <li>
+                                <img src="moiem.jpg" alt="Song cover">
+                                <div>
+                                    <h4>MOIEM</h4>
+                                    <p>Dangrangto ft Donal</p>
+                                </div>
+                                <span>03:11</span>
+                                <span class="material-symbols-outlined">play_arrow</span>
+                            </li>
+                             <li>
+                                <img src="2323.jpg" alt="Song cover">
+                                <div>
+                                    <h4>2323 </h4>
+                                    <p>Nghiêm Tổng</p>
+                                </div>
+                                <span>02:53</span>
+                                <span class="material-symbols-outlined">play_arrow</span>
+                            </li>
+                        </ul>
+                    </section>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="now-playing-bar">
+            <div class="song-details">
+                 <img src="maylangthang.jpg" alt="Now Playing">
+                 <div>
+                     <h4>Mây Lang Thang</h4>
+                     <p>TayNguyenSound</p>
+                 </div>
+                 <span class="material-symbols-outlined">favorite_border</span>
+            </div>
+            <div class="player-controls">
+                <div class="controls">
+                    <span class="material-symbols-outlined">shuffle</span>
+                    <span class="material-symbols-outlined">skip_previous</span>
+                    <span class="material-symbols-outlined play-icon-large">play_circle</span>
+                    <span class="material-symbols-outlined">skip_next</span>
+                    <span class="material-symbols-outlined">repeat</span>
+                </div>
+                <div class="progress-bar">
+                    <span>02:03</span>
+                    <div class="bar">
+                        <div class="progress"></div>
+                    </div>
+                    <span>-03:43</span>
+                </div>
+            </div>
+             <div class="volume-controls">
+                <span class="material-symbols-outlined">volume_up</span>
+                <span class="material-symbols-outlined">mic</span>
+                <span class="material-symbols-outlined">playlist_play</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
